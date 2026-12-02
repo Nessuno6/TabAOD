@@ -1,4 +1,4 @@
-# TabAOD
+﻿# TabAOD
 
 An Always On Display for rooted Samsung Galaxy tablets, which don't get One UI's own AOD.
 TabAOD replaces the system's doze screen with its own: a clock, your lock screen widgets,
@@ -71,3 +71,8 @@ own licenses: the clock adapted from AOSP (Apache 2.0) and the bundled fonts (SI
 See [NOTICE](NOTICE). The "AOSP" clock style is adapted from the Android Open Source Project
 (Apache 2.0). Fredoka, Big Shoulders Display and Bodoni Moda are bundled under the SIL Open
 Font License 1.1. Samsung's and Android's own fonts are read from the device, not bundled.
+
+## Contributors
+
+- **IlDea** ([@Nessuno6](https://github.com/Nessuno6))
+- **Antigravity** (AI coding assistant)
